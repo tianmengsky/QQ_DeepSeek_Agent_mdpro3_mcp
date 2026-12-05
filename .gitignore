@@ -1,0 +1,40 @@
+# Local SDKs & virtual environments
+.dotnet/
+.venv/
+mcp/.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Build outputs & intermediate artifacts
+out/
+build/bin/
+build/obj/
+vendor/windbot/bin/
+vendor/windbot/obj/
+vendor/windbot/BotWrapper/bin/
+vendor/windbot/BotWrapper/obj/
+
+# Runtime sessions, IPC queues, logs, and screenshots
+logs/
+*.log
+*.err
+*.out
+mcp/runtime/
+brain/req/
+brain/res/
+brain/done/
+brain/timeout/
+brain/_probe/
+brain/_*.txt
+brain/daemon.*
+
+# Card databases & user temporary files (supply cards.cdb in out/windbot/ locally)
+*.cdb
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vs/
+.vscode/
